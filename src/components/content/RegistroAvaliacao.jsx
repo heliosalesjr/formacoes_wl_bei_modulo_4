@@ -152,7 +152,7 @@ const RegistroAvaliacao = () => {
       {/* Parágrafo Padlet */}
       <div className="bg-gradient-to-r from-violet-50 to-indigo-50 dark:from-slate-800 dark:to-slate-800 rounded-xl border border-violet-200 dark:border-slate-700 p-6">
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          Uma forma prática e interessante de organizar esses registros é usar o <strong>Padlet</strong>, que costuma ser nossa principal sugestão. Ele funciona como um <strong>mural virtual</strong> onde estudantes e educadores podem postar textos, imagens, vídeos e reflexões ao longo do projeto. Isso torna o acompanhamento mais visual, colaborativo e acessível, e ainda cria uma <strong>linha do tempo rica</strong> das experiências vividas pela turma.
+          Uma forma prática e interessante de organizar esses registros é usar o <strong>Padlet</strong>, que costuma ser nossa principal sugestão. Ele funciona como um <strong>mural virtual</strong> onde os estudantes e os educadores podem postar textos, imagens, vídeos e reflexões ao longo do projeto. Isso torna o acompanhamento mais visual, colaborativo e acessível, e ainda cria uma <strong>linha do tempo rica</strong> das experiências vividas pela turma.
         </p>
       </div>
     </div>
