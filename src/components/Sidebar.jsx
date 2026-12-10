@@ -10,7 +10,7 @@ const navigation = {
       { id: 'apresentacao-1',   title: 'Vídeo de Apresentação' },
       { id: 'monitorar-avaliar', title: 'Monitorar e Avaliar' },
       { id: 'onde-estamos',     title: 'Onde Estamos no Projeto' },
-      { id: 'ao-final',         title: 'Ao Final do Projeto' },
+      { id: 'ao-final',         title: 'Ao Final do Módulo' },
     ]
   },
   'Métodos Avaliativos': {
@@ -30,10 +30,10 @@ const navigation = {
   'Culminância': {
     path: '/culminancia',
     components: [
-      { id: 'avaliacao-intro',     title: 'O que é Culminância' },
-      { id: 'culminancia-como',    title: 'Como Realizar' },
-      { id: 'exemplos-praticos',   title: 'Exemplos Práticos' },
-      { id: 'culminancia-exemplos', title: 'Possibilidades' },
+      { id: 'culminancia-intro',          title: 'O que é Culminância' },
+      { id: 'culminancia-como',           title: 'Como Realizar' },
+      { id: 'culminancia-exemplos',       title: 'Exemplos Práticos' },
+      { id: 'culminancia-possibilidades', title: 'Possibilidades' },
     ]
   },
   'Registros': {

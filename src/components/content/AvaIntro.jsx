@@ -11,7 +11,7 @@ const AvaIntro = () => {
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) markAsViewed('avaliacao-intro');
+        if (entry.isIntersecting) markAsViewed('culminancia-intro');
       },
       { threshold: 0.5 }
     );
@@ -27,7 +27,7 @@ const AvaIntro = () => {
   ];
 
   return (
-    <div ref={ref} id="avaliacao-intro" className="scroll-mt-20 rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-2xl space-y-10">
+    <div ref={ref} id="culminancia-intro" className="scroll-mt-20 rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-2xl space-y-10">
 
       {/* Título + intro */}
       <div className="text-center space-y-5">

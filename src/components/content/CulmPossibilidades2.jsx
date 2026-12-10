@@ -131,7 +131,7 @@ export default function CulmPossibilidades2() {
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) markAsViewed("culminancia-exemplos");
+        if (entry.isIntersecting) markAsViewed("culminancia-possibilidades");
       },
       { threshold: 0.5 }
     );
@@ -140,7 +140,7 @@ export default function CulmPossibilidades2() {
   }, [markAsViewed]);
 
   return (
-    <div ref={ref} id="culminancia-exemplos" className="scroll-mt-20 rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-2xl space-y-8">
+    <div ref={ref} id="culminancia-possibilidades" className="scroll-mt-20 rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-2xl space-y-8">
 
       <div className="text-center space-y-3">
         <h2 className={`${titleFont.className} text-3xl md:text-4xl font-bold bg-gradient-to-r from-green-700 to-blue-700 bg-clip-text text-transparent dark:bg-none dark:text-white`}>

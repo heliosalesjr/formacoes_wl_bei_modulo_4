@@ -181,7 +181,7 @@ const CulmExemplos = () => {
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) markAsViewed('exemplos-praticos');
+        if (entry.isIntersecting) markAsViewed('culminancia-exemplos');
       },
       { threshold: 0.5 }
     );
@@ -190,7 +190,7 @@ const CulmExemplos = () => {
   }, [markAsViewed]);
 
   return (
-    <div ref={ref} id="exemplos-praticos" className="scroll-mt-20 rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-2xl space-y-8">
+    <div ref={ref} id="culminancia-exemplos" className="scroll-mt-20 rounded-2xl bg-white dark:bg-slate-900 p-8 shadow-2xl space-y-8">
 
       <div className="text-center">
         <h2 className={`${titleFont.className} text-3xl md:text-4xl font-bold text-slate-700 dark:text-white`}>
