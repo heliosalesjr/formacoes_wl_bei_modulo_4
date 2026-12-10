@@ -10,8 +10,6 @@ const defaultProps = {
   subtitle: 'Uma descrição do curso',
   tag: 'Módulo 4',
   tagLabel: 'BEĨ Educação',
-  statNumber: '42',
-  statLabel: 'Educadores',
   buttonHref: '#content',
 }
 
@@ -41,19 +39,6 @@ describe('HeroBento', () => {
   it('exibe texto alternativo quando subtitle não é fornecido', () => {
     render(<HeroBento {...defaultProps} subtitle={undefined} />)
     expect(screen.getByText('Formação de educadores BEĨ')).toBeInTheDocument()
-  })
-
-  // ── Stat box ─────────────────────────────────────────────────────────────
-
-  it('renderiza statNumber e statLabel', () => {
-    render(<HeroBento {...defaultProps} />)
-    expect(screen.getByText('42')).toBeInTheDocument()
-    expect(screen.getByText('Educadores')).toBeInTheDocument()
-  })
-
-  it('renderiza travessão (—) quando statNumber não é fornecido', () => {
-    render(<HeroBento {...defaultProps} statNumber={undefined} />)
-    expect(screen.getByText('—')).toBeInTheDocument()
   })
 
   // ── CTA ──────────────────────────────────────────────────────────────────
