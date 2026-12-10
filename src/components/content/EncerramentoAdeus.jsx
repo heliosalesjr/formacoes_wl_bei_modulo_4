@@ -110,7 +110,7 @@ export default function EncerramentoAdeus() {
             Agradecimento Especial
           </h3>
           <p className="text-lg md:text-xl text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto">
-            A equipe da <span className="font-bold text-blue-700 dark:text-blue-400">BEĨ Educação</span> parabeniza e agradece sua dedicação, sensibilidade e compromisso com a construção de práticas inovadoras. Que os aprendizados deste curso continuem orientando suas decisões pedagógicas e ampliando o impacto do seu trabalho na escola e na vida dos alunos.
+            A equipe da <span className="font-bold text-blue-700 dark:text-blue-400">BEĨ Educação</span> parabeniza e agradece sua dedicação, sensibilidade e compromisso com a construção de práticas inovadoras. Que os aprendizados deste curso continuem orientando suas decisões pedagógicas e ampliando o impacto do seu trabalho na escola e na vida dos estudantes.
           </p>
         </div>
       </div>

@@ -7,7 +7,7 @@ import { titleFont } from '@/lib/fonts';
 const tiposRegistro = [
   'anotações simples',
   'fotos das atividades',
-  'fragmentos de falas dos alunos',
+  'fragmentos de falas dos estudantes',
   'produções escritas ou registros em áudio e vídeo',
 ];
 
@@ -70,7 +70,7 @@ const RegistroAvaliacao = () => {
       {/* Parágrafo 1 + lista */}
       <div className="bg-white dark:bg-slate-800 rounded-xl shadow border border-slate-200 dark:border-slate-700 p-6 space-y-4">
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          Ao longo do desenvolvimento do projeto, é crucial que o(a) professor(a) mantenha <strong>registros do percurso vivido pelos estudantes</strong> — não apenas dos resultados finais, mas especialmente dos processos, dos avanços e dos desafios enfrentados ao longo do caminho. Relembre alguns tópicos abordados:{' '}
+          Ao longo do desenvolvimento do projeto, é crucial que o educador mantenha <strong>registros do percurso vivido pelos estudantes</strong> — não apenas dos resultados finais, mas especialmente dos processos, dos avanços e dos desafios enfrentados ao longo do caminho. Relembre alguns tópicos abordados:{' '}
           <a
             href="https://formacoes-wl-bei-modulo-3.vercel.app/avaliacao"
             target="_blank"
@@ -114,14 +114,14 @@ const RegistroAvaliacao = () => {
       {/* Parágrafo 2 */}
       <div className="bg-gradient-to-r from-green-50 to-blue-50 dark:from-slate-800 dark:to-slate-800 rounded-xl border border-green-200 dark:border-slate-700 p-6">
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          Esse acompanhamento constante permite observar como os alunos estão se envolvendo, quais aprendizagens estão se consolidando, e como se transformam suas posturas, atitudes e níveis de engajamento. Além disso, os registros funcionam como <strong>base para a avaliação final do projeto</strong> e ajudam o(a) professor(a) a planejar com mais intencionalidade as próximas propostas pedagógicas.
+          Esse acompanhamento constante permite observar como os estudantes estão se envolvendo, quais aprendizagens estão se consolidando, e como se transformam suas posturas, atitudes e níveis de engajamento. Além disso, os registros funcionam como <strong>base para a avaliação final do projeto</strong> e ajudam o educador a planejar com mais intencionalidade as próximas propostas pedagógicas.
         </p>
       </div>
 
       {/* Parágrafo 3 */}
       <div className="bg-white dark:bg-slate-800 rounded-xl shadow border border-slate-200 dark:border-slate-700 p-6">
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          Sempre que possível, vale <strong>convidar os próprios alunos a participarem dessa construção</strong>, seja escrevendo pequenas reflexões ao final das aulas, desenhando algo que represente a vivência do dia ou gravando vídeos em que compartilham o que sentiram e aprenderam.
+          Sempre que possível, vale <strong>convidar os próprios estudantes a participarem dessa construção</strong>, seja escrevendo pequenas reflexões ao final das aulas, desenhando algo que represente a vivência do dia ou gravando vídeos em que compartilham o que sentiram e aprenderam.
         </p>
       </div>
 
@@ -152,7 +152,7 @@ const RegistroAvaliacao = () => {
       {/* Parágrafo Padlet */}
       <div className="bg-gradient-to-r from-violet-50 to-indigo-50 dark:from-slate-800 dark:to-slate-800 rounded-xl border border-violet-200 dark:border-slate-700 p-6">
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          Uma forma prática e interessante de organizar esses registros é usar o <strong>Padlet</strong>, que costuma ser nossa principal sugestão. Ele funciona como um <strong>mural virtual</strong> onde alunos e professores podem postar textos, imagens, vídeos e reflexões ao longo do projeto. Isso torna o acompanhamento mais visual, colaborativo e acessível, e ainda cria uma <strong>linha do tempo rica</strong> das experiências vividas pela turma.
+          Uma forma prática e interessante de organizar esses registros é usar o <strong>Padlet</strong>, que costuma ser nossa principal sugestão. Ele funciona como um <strong>mural virtual</strong> onde estudantes e educadores podem postar textos, imagens, vídeos e reflexões ao longo do projeto. Isso torna o acompanhamento mais visual, colaborativo e acessível, e ainda cria uma <strong>linha do tempo rica</strong> das experiências vividas pela turma.
         </p>
       </div>
     </div>

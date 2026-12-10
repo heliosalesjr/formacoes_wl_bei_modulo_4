@@ -14,7 +14,7 @@ const exemplos = [
     title: 'Feira do consumo consciente',
     titleColor: 'text-blue-700 dark:text-blue-400',
     img: '/sustentabilidade.jpg',
-    intro: <>Professores organizaram com os estudantes uma <strong>feira</strong> com estandes temáticos sobre <strong>consumo, publicidade e sustentabilidade</strong>. Cada grupo apresentou:</>,
+    intro: <>Educadores organizaram com os estudantes uma <strong>feira</strong> com estandes temáticos sobre <strong>consumo, publicidade e sustentabilidade</strong>. Cada grupo apresentou:</>,
     bullets: [
       <>um <strong>problema pesquisado</strong> (ex: consumismo na moda),</>,
       <>os <strong>dados</strong> que levantaram,</>,
@@ -31,7 +31,7 @@ const exemplos = [
     subetapas: [
       {
         titulo: '1.1. Roda de conversa:',
-        intro: <>Em sala de aula, os professores conduziram uma <strong>roda de conversa</strong> com <strong>perguntas disparadoras</strong> como:</>,
+        intro: <>Em sala de aula, os educadores conduziram uma <strong>roda de conversa</strong> com <strong>perguntas disparadoras</strong> como:</>,
         perguntas: [
           '– O que mais te surpreendeu durante a preparação da feira?',
           '– Que tipo de dúvida ou comentário os visitantes trouxeram?',
@@ -41,7 +41,7 @@ const exemplos = [
       },
       {
         titulo: '1.2. Produção escrita individual ou em dupla:',
-        intro: <>Depois, os alunos foram convidados a escrever um <strong>texto reflexivo</strong> com base em <strong>perguntas orientadoras</strong>, como:</>,
+        intro: <>Depois, os estudantes foram convidados a escrever um <strong>texto reflexivo</strong> com base em <strong>perguntas orientadoras</strong>, como:</>,
         perguntas: [
           '– Qual foi sua maior dificuldade e maior aprendizado nesse processo?',
           '– O que faria diferente se fosse repetir essa atividade?',
@@ -51,7 +51,7 @@ const exemplos = [
       },
       {
         titulo: '1.3. Socialização e síntese coletiva:',
-        texto: <>Após a produção individual, a turma pôde montar um <strong>painel/mural</strong> com trechos dos textos, frases de impacto ou destaques das rodas de conversa — uma etapa crucial que ajudou os alunos a reconhecerem <strong>padrões de pensamento</strong> e fortalece a ideia de <strong>construção conjunta do conhecimento</strong>.</>,
+        texto: <>Após a produção individual, a turma pôde montar um <strong>painel/mural</strong> com trechos dos textos, frases de impacto ou destaques das rodas de conversa — uma etapa crucial que ajudou os estudantes a reconhecerem <strong>padrões de pensamento</strong> e fortalece a ideia de <strong>construção conjunta do conhecimento</strong>.</>,
       },
     ],
     quote: <>Criou um <strong>espaço de troca</strong> entre estudantes e visitantes que valorizou o <strong>processo de aprendizagem</strong> e incentivou a <strong>escuta ativa</strong>, a <strong>oralidade</strong> e o senso de <strong>responsabilidade coletiva</strong>.</>,
@@ -81,7 +81,7 @@ const exemplos = [
     subetapas: [
       {
         titulo: '2.1. Roda de conversa:',
-        intro: <>As turmas participaram de uma <strong>roda de conversa</strong> mediada pelos professores, com perguntas disparadoras como:</>,
+        intro: <>As turmas participaram de uma <strong>roda de conversa</strong> mediada pelos educadores, com perguntas disparadoras como:</>,
         perguntas: [
           '– O que mais chamou sua atenção enquanto pesquisavam e montavam o cartaz?',
           '– Foi difícil explicar o tema para os colegas?',
@@ -97,10 +97,10 @@ const exemplos = [
           '– autoavaliações em grupo, refletindo sobre a colaboração entre os colegas;',
           '– ou textos opinativos avaliando o impacto da ação na escola.',
         ],
-        nota: <>Esses registros serviram tanto como <strong>instrumento de avaliação</strong> quanto como forma de os alunos se apropriarem do <strong>percurso vivido</strong>, reconhecendo a importância de discutir <strong>temas sociais</strong> de maneira <strong>crítica e criativa</strong> dentro da escola.</>,
+        nota: <>Esses registros serviram tanto como <strong>instrumento de avaliação</strong> quanto como forma de os estudantes se apropriarem do <strong>percurso vivido</strong>, reconhecendo a importância de discutir <strong>temas sociais</strong> de maneira <strong>crítica e criativa</strong> dentro da escola.</>,
       },
     ],
-    quote: <>Favoreceu a <strong>organização das ideias</strong> e a <strong>comunicação visual</strong>, ao exigir que os alunos selecionassem, sintetizassem e explicassem os conteúdos de forma <strong>acessível e coerente</strong>.</>,
+    quote: <>Favoreceu a <strong>organização das ideias</strong> e a <strong>comunicação visual</strong>, ao exigir que os estudantes selecionassem, sintetizassem e explicassem os conteúdos de forma <strong>acessível e coerente</strong>.</>,
   },
   {
     value: 'item-3',
@@ -109,7 +109,7 @@ const exemplos = [
     title: 'Roda de conversa com a comunidade escolar',
     titleColor: 'text-violet-700 dark:text-violet-400',
     img: '/dialogo.png',
-    intro: <>Alguns professores convidaram os <strong>familiares dos estudantes</strong> para uma <strong>roda de conversa</strong> onde cada aluno compartilhou:</>,
+    intro: <>Alguns educadores convidaram os <strong>familiares dos estudantes</strong> para uma <strong>roda de conversa</strong> onde cada estudante compartilhou:</>,
     bullets: [
       <>algo que <strong>aprendeu</strong>;</>,
       <>como isso <strong>mudou seus hábitos em casa</strong>;</>,
@@ -144,7 +144,7 @@ const exemplos = [
     quoteBg: 'bg-orange-50 dark:bg-orange-950/30',
     subetapas: [
       {
-        intro: <>Após a simulação, o professor conduziu uma <strong>roda de conversa</strong> com <strong>perguntas orientadoras</strong>:</>,
+        intro: <>Após a simulação, o educador conduziu uma <strong>roda de conversa</strong> com <strong>perguntas orientadoras</strong>:</>,
         perguntas: [
           '– Quais escolhas foram mais difíceis de tomar?',
           '– Em algum momento o grupo discordou sobre o que era mais importante? Como resolveram?',

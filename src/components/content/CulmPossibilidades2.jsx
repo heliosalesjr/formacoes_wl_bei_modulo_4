@@ -118,7 +118,7 @@ const possibilidades = [
     label: "Roda de Conversa de Fechamento",
     titleColor: "text-teal-700 dark:text-teal-400",
     content: [
-      <>Uma roda simples já pode funcionar como culminância: os alunos compartilham o que foi <strong>marcante</strong> e o que <strong>aprenderam</strong>.</>,
+      <>Uma roda simples já pode funcionar como culminância: os estudantes compartilham o que foi <strong>marcante</strong> e o que <strong>aprenderam</strong>.</>,
       <>Desenvolve <strong>empatia, escuta ativa e reflexão profunda</strong>.</>,
     ],
   },

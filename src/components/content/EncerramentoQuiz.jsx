@@ -17,7 +17,7 @@ const perguntas = [
     id: 1,
     enunciado: "Qual das opções abaixo descreve melhor o conceito de culminância em um projeto pedagógico?",
     opcoes: [
-      "A) Um evento final com apresentações dos alunos para a comunidade",
+      "A) Um evento final com apresentações dos estudantes para a comunidade",
       "B) Um momento isolado para encerrar o projeto com festa",
       "C) Uma etapa que integra apresentação, sistematização e reflexão sobre a experiência vivida",
       "D) Um produto final obrigatório para avaliação do desempenho",
@@ -49,7 +49,7 @@ const perguntas = [
   },
   {
     id: 3,
-    enunciado: "Durante a culminância, por que é importante envolver os próprios alunos nos registros do processo?",
+    enunciado: "Durante a culminância, por que é importante envolver os próprios estudantes nos registros do processo?",
     opcoes: [
       "A) Para garantir evidências visuais para a coordenação pedagógica",
       "B) Para substituir a avaliação escrita ao final do projeto",
@@ -58,9 +58,9 @@ const perguntas = [
     ],
     correta: 2,
     feedbacks: [
-      "Embora possa gerar evidências, não é esse o objetivo principal do envolvimento dos alunos nos registros.",
-      "Incorreto. O registro dos alunos não substitui outras formas de avaliação, mas as complementa.",
-      "Correto! Envolver os alunos nos registros fortalece seu protagonismo e desenvolve a capacidade de autorreflexão.",
+      "Embora possa gerar evidências, não é esse o objetivo principal do envolvimento dos estudantes nos registros.",
+      "Incorreto. O registro dos estudantes não substitui outras formas de avaliação, mas as complementa.",
+      "Correto! Envolver os estudantes nos registros fortalece seu protagonismo e desenvolve a capacidade de autorreflexão.",
       "Incorreto. O objetivo não é burocrático, mas pedagógico, visando o desenvolvimento da autonomia dos estudantes.",
     ],
   },
@@ -70,7 +70,7 @@ const perguntas = [
     opcoes: [
       "A) Roda de conversa com especialistas da área",
       "B) Feira com jogos e comidas típicas",
-      "C) Roda de conversa com familiares, em que os alunos compartilham o que aprenderam e como isso impactou suas vidas",
+      "C) Roda de conversa com familiares, em que os estudantes compartilham o que aprenderam e como isso impactou suas vidas",
       "D) Entrega de certificados de participação",
     ],
     correta: 2,
@@ -103,14 +103,14 @@ const perguntas = [
     enunciado: "A culminância precisa ser um evento formal e complexo?",
     opcoes: [
       "A) Sim, pois deve envolver toda a escola e comunidade externa",
-      "B) Não, pode ser simples, desde que envolva sentido para os alunos e reflexão sobre o processo vivido",
+      "B) Não, pode ser simples, desde que envolva sentido para os estudantes e reflexão sobre o processo vivido",
       "C) Sim, para garantir que todos os estudantes sejam avaliados igualmente",
       "D) Não, mas deve ter caráter avaliativo exclusivamente somativo",
     ],
     correta: 1,
     feedbacks: [
       "Incorreto. A culminância não precisa ser formal ou envolver necessariamente toda a escola e comunidade externa.",
-      "Perfeito! A culminância pode ser simples, o importante é que tenha significado para os alunos e promova reflexão.",
+      "Perfeito! A culminância pode ser simples, o importante é que tenha significado para os estudantes e promova reflexão.",
       "Incorreto. A formalidade e complexidade não garantem avaliação mais adequada ou igualitária.",
       "Incorreto. A culminância não deve ter caráter exclusivamente somativo, mas sim reflexivo sobre todo o processo.",
     ],

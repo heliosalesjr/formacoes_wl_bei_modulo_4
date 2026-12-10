@@ -35,7 +35,7 @@ const MARelevanciaProfissional = () => {
             </h3>
           </div>
           <p className="text-slate-700 dark:text-slate-300 text-lg leading-relaxed">
-            A <strong>autoavaliação</strong>, além de ser uma ferramenta importante durante a vida escolar, tem um papel ainda mais relevante quando pensamos no futuro <strong>profissional</strong> dos estudantes. No <strong>ambiente de trabalho</strong>, é comum que as pessoas precisem <strong>revisar suas próprias entregas</strong>, identificar <strong>pontos de melhoria</strong> e buscar formas de se <strong>desenvolver</strong> sem depender exclusivamente do olhar de um gestor. Por isso, ao propor momentos de <strong>reflexão</strong> em sala de aula, o professor contribui para a formação de um <strong>hábito</strong> que será essencial ao longo da vida.
+            A <strong>autoavaliação</strong>, além de ser uma ferramenta importante durante a vida escolar, tem um papel ainda mais relevante quando pensamos no futuro <strong>profissional</strong> dos estudantes. No <strong>ambiente de trabalho</strong>, é comum que as pessoas precisem <strong>revisar suas próprias entregas</strong>, identificar <strong>pontos de melhoria</strong> e buscar formas de se <strong>desenvolver</strong> sem depender exclusivamente do olhar de um gestor. Por isso, ao propor momentos de <strong>reflexão</strong> em sala de aula, o educador contribui para a formação de um <strong>hábito</strong> que será essencial ao longo da vida.
           </p>
         </div>
 

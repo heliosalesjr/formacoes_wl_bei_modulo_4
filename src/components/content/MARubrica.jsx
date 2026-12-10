@@ -109,8 +109,8 @@ const MARubrica = () => {
               </p>
               <ul className="list-disc list-inside space-y-3 text-left">
                 <li>
-                  <strong className="bg-white text-blue-800 px-1.5 py-0.5 rounded mx-0.5">Para o(a) professor(a)</strong>:{' '}
-                  a rubrica funciona como um guia para observar o que os alunos já conseguem fazer e o que ainda estão desenvolvendo.{' '}
+                  <strong className="bg-white text-blue-800 px-1.5 py-0.5 rounded mx-0.5">Para o educador</strong>:{' '}
+                  a rubrica funciona como um guia para observar o que os estudantes já conseguem fazer e o que ainda estão desenvolvendo.{' '}
                   <strong className="bg-white text-blue-800 px-1.5 py-0.5 rounded mx-0.5">Ela ajuda a acompanhar o progresso</strong>{' '}
                   sem depender apenas de notas ou provas.
                 </li>
@@ -126,7 +126,7 @@ const MARubrica = () => {
               <p className="font-bold pt-2">
                 Isso é especialmente importante em{' '}
                 <strong className="bg-white text-blue-800 px-1.5 py-0.5 rounded mx-0.5">momentos de autoavaliação</strong>{' '}
-                ou quando os alunos avaliam colegas, temas que vamos ver a seguir.
+                ou quando os estudantes avaliam colegas, temas que vamos ver a seguir.
               </p>
             </div>
           </motion.div>

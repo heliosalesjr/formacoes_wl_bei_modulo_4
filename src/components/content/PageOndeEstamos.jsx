@@ -69,7 +69,7 @@ const accordionItems = [
     title: 'Promova uma conversa com a turma toda',
     content: (
       <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-        É um bom momento para <strong>escutar o que eles e elas sentiram</strong> ao longo do projeto. Perguntas como <span className="italic">"O que foi mais difícil?"</span>, <span className="italic">"O que surpreendeu?"</span>, <span className="italic">"O que pode melhorar nos próximos projetos?"</span> ajudam a turma a <strong>elaborar o que viveu</strong> — e também trazem <strong>bons insights</strong> para o(a) professor(a).
+        É um bom momento para <strong>escutar o que eles e elas sentiram</strong> ao longo do projeto. Perguntas como <span className="italic">"O que foi mais difícil?"</span>, <span className="italic">"O que surpreendeu?"</span>, <span className="italic">"O que pode melhorar nos próximos projetos?"</span> ajudam a turma a <strong>elaborar o que viveu</strong> — e também trazem <strong>bons insights</strong> para o educador.
       </p>
     ),
   },

@@ -16,7 +16,7 @@ const secoes = [
     quoteBg: 'bg-blue-50 dark:bg-blue-950/30',
     title: 'O que se faz com o que foi vivido?',
     text: 'Alguns registros podem ser arquivados, mas será que precisam ser esquecidos? Uma roda de conversa com a turma, uma devolutiva pública com a comunidade, uma reinterpretação do projeto em formato de portfólio ou mural permanente na escola… Tudo isso ajuda a tornar os aprendizados mais duradouros, vivos e significativos.',
-    quote: 'Mais do que um encerramento, o pós-culminância pode ser um espaço de fortalecimento da autoria dos alunos e da coletividade.',
+    quote: 'Mais do que um encerramento, o pós-culminância pode ser um espaço de fortalecimento da autoria dos estudantes e da coletividade.',
   },
   {
     side: 'left',
