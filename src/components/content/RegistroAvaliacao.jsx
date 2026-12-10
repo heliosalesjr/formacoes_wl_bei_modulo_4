@@ -43,7 +43,7 @@ const RegistroAvaliacao = () => {
           <div className="relative w-full h-[85vh]">
             <Image
               src="/registro.png"
-              alt="Exemplo de Padlet expandido"
+              alt="Mural do Padlet 'Aprendendo a lidar com dinheiro — Programa de Educação Financeira BEĨ Educação/SEDUC-MT 2024', com colunas de publicações de escolas reunindo fotos, descrições das atividades e dados das turmas"
               fill
               className="object-contain"
               sizes="100vw"
@@ -134,7 +134,7 @@ const RegistroAvaliacao = () => {
       >
         <Image
           src="/registro.png"
-          alt="Exemplo de Padlet"
+          alt="Mural do Padlet do programa Aprendendo a Lidar com Dinheiro, com publicações enviadas por escolas"
           fill
           sizes="(max-width: 768px) 100vw, 800px"
           className="object-cover group-hover:scale-105 transition-transform duration-300"

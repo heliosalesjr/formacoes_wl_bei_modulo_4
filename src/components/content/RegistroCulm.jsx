@@ -8,7 +8,7 @@ const secoes = [
   {
     side: 'right',
     img: '/stu.png',
-    imgAlt: 'Estudantes após a culminância',
+    imgAlt: 'Estudante sorridente abraçando seus cadernos em uma biblioteca',
     titleColor: 'text-blue-700 dark:text-blue-400',
     border: 'border-slate-200 dark:border-slate-700',
     bg: 'bg-white dark:bg-slate-800',
@@ -21,7 +21,7 @@ const secoes = [
   {
     side: 'left',
     img: '/grow.png',
-    imgAlt: 'Crescimento e continuidade',
+    imgAlt: 'Estudantes em sala de aula diante de uma lousa com um gráfico de barras em curva ascendente',
     titleColor: 'text-green-700 dark:text-green-400',
     border: 'border-green-200 dark:border-green-800',
     bg: 'bg-gradient-to-r from-green-50 to-emerald-50 dark:from-slate-800 dark:to-slate-800',
@@ -33,7 +33,7 @@ const secoes = [
   {
     side: 'right',
     img: '/manda.png',
-    imgAlt: 'Comunicando o projeto',
+    imgAlt: 'Pessoa tocando o botão Enviar em um aplicativo de mensagens no celular',
     titleColor: 'text-violet-700 dark:text-violet-400',
     border: 'border-slate-200 dark:border-slate-700',
     bg: 'bg-white dark:bg-slate-800',

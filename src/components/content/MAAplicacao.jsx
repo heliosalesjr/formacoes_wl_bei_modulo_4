@@ -96,7 +96,7 @@ const MAApplicacao = () => {
             <div className="w-full rounded-xl overflow-hidden border border-violet-100 dark:border-violet-900 shadow">
               <Image
                 src="/folha.png"
-                alt="Folha de reflexão"
+                alt="Folha de reflexão dividida em três colunas: 'O que aprendi?', 'O que fiz bem?' e 'O que posso melhorar?'"
                 width={1200}
                 height={800}
                 className="w-full h-auto"

@@ -131,7 +131,7 @@ export default function PageOndeEstamos() {
       <div className="relative min-h-[380px] md:min-h-[460px]">
         <Image
           src="/teacho.jpg"
-          alt="Onde estamos no projeto"
+          alt="Educador escrevendo as palavras 'Reduce', 'Reuse' e 'Recycle' em uma lousa"
           fill
           sizes="(max-width: 768px) 100vw, 960px"
           className="object-cover object-center"

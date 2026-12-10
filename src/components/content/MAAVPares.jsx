@@ -74,7 +74,7 @@ const MAAvPares = () => {
         <div className="relative rounded-xl overflow-hidden shadow-lg border border-blue-200 dark:border-blue-800 min-h-[280px]">
           <Image
             src="/alunes.jpg"
-            alt="Estudantes trabalhando em grupo"
+            alt="Estudantes escrevendo em suas carteiras durante uma atividade em sala de aula"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover"

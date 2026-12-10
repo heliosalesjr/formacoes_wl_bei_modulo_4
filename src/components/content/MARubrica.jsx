@@ -44,7 +44,7 @@ const MARubrica = () => {
             >
               <Image
                 src="/rubrica.jpg"
-                alt="Lembrando da rubrica"
+                alt=""
                 fill
                 className="object-cover object-center"
                 priority

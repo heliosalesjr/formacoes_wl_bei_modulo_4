@@ -62,7 +62,7 @@ export default function EncerramentoAdeus() {
       <div className="relative w-full h-64 md:h-96 rounded-2xl overflow-hidden shadow-xl">
         <Image
           src="/proud.png"
-          alt="Educadores em formação"
+          alt="Educadora de costas em uma sala de aula, diante da lousa com a frase 'A Educação Transforma Vidas'"
           fill
           className="object-cover"
         />

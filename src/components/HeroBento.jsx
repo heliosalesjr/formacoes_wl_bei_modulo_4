@@ -104,7 +104,7 @@ export default function HeroBento({
             <div className="absolute inset-[10%]">
               <Image
                 src="/ald.png"
-                alt=""
+                alt="Logotipo da coleção Aprendendo a Lidar com Dinheiro"
                 fill
                 className="object-cover mix-blend-screen"
               />
@@ -129,7 +129,7 @@ export default function HeroBento({
             <div className="relative w-3/5 h-3/5 transition-transform duration-500 group-hover:scale-110">
               <Image
                 src="/trio.png"
-                alt="Trio"
+                alt="Logotipo alternativo da BEĨ Educação"
                 fill
                 className="object-contain"
               />

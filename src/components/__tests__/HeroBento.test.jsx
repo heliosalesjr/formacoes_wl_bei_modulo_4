@@ -109,6 +109,13 @@ describe('HeroBento', () => {
 
   it('renderiza a imagem trio com alt correto', () => {
     render(<HeroBento {...defaultProps} />)
-    expect(screen.getByAltText('Trio')).toBeInTheDocument()
+    expect(screen.getByAltText('Logotipo alternativo da BEĨ Educação')).toBeInTheDocument()
+  })
+
+  it('renderiza o logotipo da coleção com alt descritivo', () => {
+    render(<HeroBento {...defaultProps} />)
+    expect(
+      screen.getByAltText('Logotipo da coleção Aprendendo a Lidar com Dinheiro')
+    ).toBeInTheDocument()
   })
 })

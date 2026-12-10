@@ -64,7 +64,7 @@ const AvaIntro = () => {
         <div className="relative rounded-xl overflow-hidden shadow-lg min-h-[260px]">
           <Image
             src="/culminancia.jpg"
-            alt="Culminância do projeto"
+            alt="Vista de cima de uma mesa de estudos: uma pessoa faz anotações em um caderno enquanto assiste a uma aula on-line no computador"
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover hover:scale-105 transition-transform duration-300"
@@ -77,7 +77,7 @@ const AvaIntro = () => {
         <div className="relative rounded-xl overflow-hidden shadow-lg min-h-[220px] order-2 md:order-1">
           <Image
             src="/checky.jpg"
-            alt="Avaliação do projeto"
+            alt="Mão preenchendo uma lista de verificação manuscrita em um caderno, com parte dos itens já marcados"
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover hover:scale-105 transition-transform duration-300"

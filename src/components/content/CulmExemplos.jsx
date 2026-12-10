@@ -14,6 +14,7 @@ const exemplos = [
     title: 'Feira do consumo consciente',
     titleColor: 'text-blue-700 dark:text-blue-400',
     img: '/sustentabilidade.jpg',
+    imgAlt: 'Mão segurando um cartão com o símbolo da reciclagem, com árvores verdes ao fundo',
     intro: <>Educadores organizaram com os estudantes uma <strong>feira</strong> com estandes temáticos sobre <strong>consumo, publicidade e sustentabilidade</strong>. Cada grupo apresentou:</>,
     bullets: [
       <>um <strong>problema pesquisado</strong> (ex: consumismo na moda),</>,
@@ -63,6 +64,7 @@ const exemplos = [
     title: 'Exposição de cartazes e infográficos',
     titleColor: 'text-green-700 dark:text-green-400',
     img: '/cartazes.png',
+    imgAlt: 'Corredor de escola com as paredes cobertas de cartazes, mapas e trabalhos dos estudantes',
     intro: <>Algumas turmas montaram uma <strong>exposição</strong> com <strong>cartazes feitos em grupo</strong> sobre temas como:</>,
     bullets: [
       <><strong>propaganda infantil</strong>,</>,
@@ -109,6 +111,7 @@ const exemplos = [
     title: 'Roda de conversa com a comunidade escolar',
     titleColor: 'text-violet-700 dark:text-violet-400',
     img: '/dialogo.png',
+    imgAlt: 'Educador sentado na grama em roda com crianças, segurando um livro aberto, no pátio da escola',
     intro: <>Alguns educadores convidaram os <strong>familiares dos estudantes</strong> para uma <strong>roda de conversa</strong> onde cada estudante compartilhou:</>,
     bullets: [
       <>algo que <strong>aprendeu</strong>;</>,
@@ -128,6 +131,7 @@ const exemplos = [
     title: 'Simulação de escolhas financeiras',
     titleColor: 'text-orange-700 dark:text-orange-400',
     img: '/simula.png',
+    imgAlt: 'Pessoa de costas observando a vitrine de uma loja com eletrônicos e etiquetas de preço em reais',
     intro: <>Em uma escola rural, a culminância foi a realização de uma <strong>simulação prática</strong>. Cada grupo recebeu um <strong>"orçamento" fictício</strong> e precisou <strong>tomar decisões</strong> com base em uma planilha. Depois, apresentaram:</>,
     bullets: [
       <>o que escolheram <strong>priorizar</strong>;</>,
@@ -199,7 +203,7 @@ const CulmExemplos = () => {
       </div>
 
       <div className="w-full space-y-3">
-        {exemplos.map(({ value, num, numBg, title, titleColor, img, intro, bullets, bulletColor, bulletBg, extraText, reflexBg, reflexTitle, subBorder, subTitle, subetapas, quoteColor, quoteBg, quote }) => {
+        {exemplos.map(({ value, num, numBg, title, titleColor, img, imgAlt, intro, bullets, bulletColor, bulletBg, extraText, reflexBg, reflexTitle, subBorder, subTitle, subetapas, quoteColor, quoteBg, quote }) => {
           const isOpen = openItem === value;
           return (
             <div key={value} className="bg-white dark:bg-slate-800 rounded-xl shadow border border-slate-200 dark:border-slate-700 overflow-hidden">
@@ -236,7 +240,7 @@ const CulmExemplos = () => {
                     <div className="px-6 pb-6 space-y-5 pt-1">
 
                       <div className="relative w-full h-96 rounded-xl overflow-hidden shadow">
-                        <Image src={img} alt={title} fill className="object-cover" sizes="(max-width: 768px) 100vw, 800px" />
+                        <Image src={img} alt={imgAlt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 800px" />
                       </div>
 
                       <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{intro}</p>

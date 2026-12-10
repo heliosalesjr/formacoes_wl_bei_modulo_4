@@ -27,7 +27,7 @@ const PageApresentacao2 = () => {
         <div className="relative w-full h-full min-h-[300px] overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
           <Image
             src="/check2.png"
-            alt="Objetivos do módulo"
+            alt="Mão marcando itens com um visto em uma lista impressa"
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover transition-transform duration-300 hover:scale-105"
