@@ -89,7 +89,7 @@ jest.mock('next/navigation', () => ({
 
 O `jest.fn()` cria uma função mock que pode ser configurada por teste:
 ```js
-usePathname.mockReturnValue('/modulo1')
+usePathname.mockReturnValue('/metodosavaliativos')
 ```
 
 ### `next/image` e `next/link` (automáticos)
@@ -135,21 +135,20 @@ O hero é um componente majoritariamente de apresentação, mas tem lógica sufi
 | Teste | O que verifica | Por quê |
 |---|---|---|
 | Renderiza título via prop | `getByRole('heading', { level: 1 })` | Props chegam corretamente |
-| Renderiza tag quando fornecida | `getByText('Módulo 1')` | Renderização condicional |
+| Renderiza tag quando fornecida | `getByText('Módulo 4')` | Renderização condicional |
 | Não renderiza tag quando ausente | `queryByText` → `not.toBeInTheDocument` | Garante que o `&&` funciona |
 | Renderiza subtitle | `getByText(subtitle)` | Prop string exibida |
 | Fallback sem subtitle | `getByText('Formação de educadores BEĨ')` | Branch else do ternário |
-| statNumber e statLabel | `getByText('42')` | Props numéricas |
-| Fallback stat (travessão) | `getByText('—')` | `undefined` tratado |
 | Link com buttonText | `getByRole('link')` + `toHaveAttribute('href')` | CTA com href correto |
 | Botão scroll sem buttonText | `getByRole('button')` | Renderização condicional |
 | scrollIntoView no clique | Mock de `document.querySelector` | Comportamento do scroll suave |
 | Animação (opacity-100) | `waitFor` + `querySelector` | `useEffect` dispara animação |
 | Links sociais | `getByRole('link', { name: /instagram/i })` | 3 redes sociais presentes |
 | Links abrem em nova aba | `toHaveAttribute('target', '_blank')` | Segurança/UX |
-| Imagem trio | `getByAltText('Trio')` | `next/image` mockado corretamente |
+| Imagem trio | `getByAltText('Logotipo alternativo da BEĨ Educação')` | `next/image` mockado corretamente |
+| Logotipo da coleção com alt descritivo | `getByAltText('Logotipo da coleção Aprendendo a Lidar com Dinheiro')` | Acessibilidade da imagem |
 
-### `Navbar.test.jsx` — 14 testes
+### `Navbar.test.jsx` — 16 testes
 
 O Navbar tem a lógica de dark mode — a mais rica do projeto para testar:
 
@@ -165,31 +164,28 @@ O Navbar tem a lógica de dark mode — a mais rica do projeto para testar:
 | Salva `'dark'` no localStorage | `localStorage.getItem('theme')` | Persistência |
 | Salva `'light'` ao voltar | Segunda alternância | Toggle persistente bidirecional |
 | Inicializa em dark se localStorage='dark' | `classList.contains('dark')` → true | Hidratação do tema |
-| Hamburger mobile presente | `getByRole('button', { name: 'Abrir menu' })` | Acessibilidade mobile |
-| Menu mobile abre | Após clique → `'Fechar menu'` | Interação mobile |
+| Hamburger mobile presente | `getByRole('button', { name: 'Abrir menu de navegação' })` | Acessibilidade mobile |
+| Menu mobile abre | Após clique → `'Fechar menu de navegação'` | Interação mobile |
 | Links no dropdown mobile | `getAllByText('Apresentação')` | Menu expandido exibe links |
 | Link ativo tem `text-blue-700` | `className.toContain` | Destaque da página atual |
 | Backdrop-blur após scroll > 20px | `dispatchEvent(scroll)` + `querySelector` | Comportamento ao rolar |
 | Blur remove ao voltar ao topo | `scrollY = 0` + evento | Estado reverso do scroll |
 
-### `Sidebar.test.jsx` — 16 testes
+### `Sidebar.test.jsx` — 13 testes
 
 A Sidebar é o componente mais complexo: combina contexto, roteamento e DOM manipulation.
 
 | Teste | O que verifica | Por quê |
 |---|---|---|
-| Toggle com aria-label correto | `getByRole('button', { name: 'Abrir menu' })` | Acessibilidade |
+| Toggle com aria-label correto | `getByRole('button', { name: 'Abrir menu de conteúdo' })` | Acessibilidade |
 | Inicia fechada (`-translate-x-full`) | `querySelector` | Estado inicial |
 | Abre ao clicar no toggle | `translate-x-0` aparece | Toggle funciona |
-| Muda aria-label ao abrir | `'Fechar menu'` | Acessibilidade dinâmica |
+| Muda aria-label ao abrir | `'Fechar menu de conteúdo'` | Acessibilidade dinâmica |
 | Overlay renderizado quando aberta | `[class*="bg-black"]` | Backdrop presente |
 | Fecha ao clicar no overlay | `-translate-x-full` volta | Clique fora fecha |
 | Botões de seção renderizados | Nomes exatos (sem regex) | Estrutura de navegação |
 | Seção ativa tem `text-blue-600` | `className.toContain` | Highlight da página atual |
-| Sub-itens da seção Apresentação | `getByRole('button', { name: /Apresentação do Curso/i })` | Estrutura aninhada |
-| `router.push` ao clicar em seção diferente | `mockPush` chamado com `/modulo1` | Navegação funciona |
-| `scrollIntoView` ao clicar em sub-item na mesma página | `jest.spyOn(document, 'getElementById')` | Scroll suave funciona |
-| Círculo vazio para itens não vistos | `querySelector('.border-slate-300')` | Estado de progresso |
+| `router.push` ao clicar em seção diferente | `mockPush` chamado com `/metodosavaliativos` | Navegação funciona |
 | `forceOpen=true` abre a sidebar | `translate-x-0` sem clique | Prop controlada |
 | `onToggle` chamado com `true` ao abrir | `mockOnToggle` verificado | Callback para o pai |
 | `onToggle` chamado com `false` ao fechar | `toHaveBeenLastCalledWith(false)` | Callback bidirecional |
@@ -222,7 +218,7 @@ function renderSidebar(props = {}, pathname = '/') {
   ...
 }
 // Uso:
-renderSidebar({}, '/modulo1')
+renderSidebar({}, '/metodosavaliativos')
 ```
 
 ---
@@ -248,7 +244,7 @@ PASS src/components/__tests__/Navbar.test.jsx
 PASS src/components/__tests__/Sidebar.test.jsx
 
 Test Suites: 3 passed, 3 total
-Tests:       46 passed, 46 total
+Tests:       42 passed, 42 total
 ```
 
 ---
@@ -256,15 +252,15 @@ Tests:       46 passed, 46 total
 ## 8. Estrutura de Arquivos
 
 ```
-formacoes_bei/
+formacoes_wl_bei_modulo4/
 ├── jest.config.js                          # Configuração do Jest com next/jest
 ├── jest.setup.js                           # Import do jest-dom (matchers)
 └── src/
     └── components/
         └── __tests__/
-            ├── HeroBento.test.jsx          # 14 testes
+            ├── HeroBento.test.jsx          # 13 testes
             ├── Navbar.test.jsx             # 16 testes
-            └── Sidebar.test.jsx            # 16 testes
+            └── Sidebar.test.jsx            # 13 testes
 ```
 
 ---
