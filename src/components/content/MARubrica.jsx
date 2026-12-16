@@ -68,7 +68,7 @@ const MARubrica = () => {
                   <strong className="bg-white/90 text-blue-800 px-1.5 py-0.5 rounded mx-0.5">autoavaliação</strong>,
                   vale retomar uma ferramenta{' '}
                   <a
-                    href="https://formacoes-wl-bei-modulo-3.vercel.app/avaliacao"
+                    href="https://www.educacaofinanceiram3.beieducacaopedagogico.com/avaliacao"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="underline hover:text-blue-200"

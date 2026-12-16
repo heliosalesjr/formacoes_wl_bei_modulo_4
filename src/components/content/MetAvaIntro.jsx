@@ -29,7 +29,7 @@ const MetAvaIntro = () => {
         <p className="text-slate-700 dark:text-slate-300 text-lg leading-relaxed max-w-3xl mx-auto">
           Nos módulos anteriores, já discutimos os{' '}
           <a
-            href="https://formacoes-wl-bei-modulo-3.vercel.app/metodosavaliativos#tipos-avaliacao"
+            href="https://www.educacaofinanceiram3.beieducacaopedagogico.com/metodosavaliativos#tipos-avaliacao"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-700 dark:text-blue-400 underline hover:text-blue-900 dark:hover:text-blue-300"

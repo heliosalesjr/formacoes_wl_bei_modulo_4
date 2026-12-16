@@ -72,7 +72,7 @@ const RegistroAvaliacao = () => {
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
           Ao longo do desenvolvimento do projeto, é crucial que o educador mantenha <strong>registros do percurso vivido pelos estudantes</strong> — não apenas dos resultados finais, mas especialmente dos processos, dos avanços e dos desafios enfrentados ao longo do caminho. Relembre alguns tópicos abordados:{' '}
           <a
-            href="https://formacoes-wl-bei-modulo-3.vercel.app/avaliacao"
+            href="https://www.educacaofinanceiram3.beieducacaopedagogico.com/avaliacao"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-700 dark:text-blue-400 underline hover:text-blue-900 dark:hover:text-blue-300 font-medium"
@@ -81,7 +81,7 @@ const RegistroAvaliacao = () => {
           </a>
           ,{' '}
           <a
-            href="https://formacoes-wl-bei.vercel.app/material#mat-5"
+            href="https://www.educacaofinanceiram1.beieducacaopedagogico.com/material#mat-5"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-700 dark:text-blue-400 underline hover:text-blue-900 dark:hover:text-blue-300 font-medium"
@@ -90,7 +90,7 @@ const RegistroAvaliacao = () => {
           </a>{' '}
           e{' '}
           <a
-            href="https://formacoes-wl-bei.vercel.app/material#mat-6"
+            href="https://www.educacaofinanceiram1.beieducacaopedagogico.com/material#mat-6"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-700 dark:text-blue-400 underline hover:text-blue-900 dark:hover:text-blue-300 font-medium"
